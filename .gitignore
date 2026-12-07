@@ -1,0 +1,6 @@
+.venv/
+.venv-1/
+.tmp.driveupload/
+__pycache__/
+*.pyc
+.vscode/
